@@ -18,7 +18,6 @@ def log_message(message):
 
 
     
-    
 
 async def send_graphql_multipart():
     async with async_playwright() as p:
